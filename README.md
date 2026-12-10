@@ -32,12 +32,12 @@ The React app includes a navigation component, a top-stories section and a lates
 Build a production bundle with `npm run build`.
 
 ## Algorithm scripts
-The Python scripts in `algorithms/implemented algorithms/` explore retrieving article links from trending topics and extracting article text. Some scripts depend on external services and command-line tools such as `twurl`, Google search libraries and NewsPlease. Their historical API assumptions may no longer work without changes.
+The Python scripts explore retrieving article links from trending topics and extracting article text. Some depend on external services and command-line tools such as `twurl`, Google search libraries and NewsPlease. Their historical API assumptions may no longer work without changes.
 
 The scripts also include legacy Python syntax and environment-specific behavior. Treat them as research prototypes and review dependencies and API availability before running them.
 
 ## Project documentation
-The `algorithms/pdfs/` directory contains design reports, proposed-method material and presentation files that provide additional project context.
+The `algorithms/pdfs/` directory contains design reports, proposed-method material and presentation files.
 
 ## Limitations
 This repository combines research artefacts and a front-end prototype. The presence of a ranking or retrieval script does not mean it is currently integrated into the React application.
